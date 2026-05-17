@@ -1,0 +1,21 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.so
+venv/
+env/
+ENV/
+.env
+*.egg-info/
+dist/
+build/
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
+instance/
+.ipynb_checkpoints
+*.pem
+*.key
+secrets.json

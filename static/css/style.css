@@ -1,0 +1,169 @@
+/* Custom styles for the Student Database Management System */
+
+/* General styles */
+.page-heading {
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid var(--bs-gray-300);
+    padding-bottom: 0.5rem;
+}
+
+/* Cards with hover effect */
+.dashboard-card {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+/* Stats counter */
+.stats-counter {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: var(--bs-primary);
+}
+
+/* Table styles */
+.table-container {
+    overflow-x: auto;
+}
+
+/* Action button group */
+.action-buttons .btn {
+    margin-right: 0.25rem;
+}
+
+/* Form styles */
+.form-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.required-field::after {
+    content: "*";
+    color: var(--bs-danger);
+    margin-left: 2px;
+}
+
+/* Chart containers */
+.chart-container {
+    height: 400px;
+    margin-bottom: 2rem;
+}
+
+.small-chart-container {
+    height: 250px;
+}
+
+/* Report page styles */
+.report-header {
+    margin-bottom: 2rem;
+}
+
+.report-info {
+    margin-bottom: 1.5rem;
+}
+
+/* Achievement badges */
+.achievement-badge {
+    display: inline-block;
+    padding: 0.5rem;
+    margin: 0.25rem;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    text-align: center;
+    font-size: 1.5rem;
+    transition: transform 0.3s;
+}
+
+.achievement-badge:hover {
+    transform: scale(1.1);
+}
+
+/* Student profile card */
+.student-profile {
+    background: linear-gradient(135deg, var(--bs-primary), var(--bs-info));
+    color: white;
+    border-radius: 15px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+}
+
+/* GPA display */
+.gpa-display {
+    font-size: 3rem;
+    font-weight: bold;
+    text-align: center;
+    padding: 1rem;
+    border-radius: 10px;
+    background: var(--bs-success);
+    color: white;
+}
+
+/* Attendance status badges */
+.attendance-present {
+    background-color: var(--bs-success);
+}
+
+.attendance-absent {
+    background-color: var(--bs-danger);
+}
+
+.attendance-late {
+    background-color: var(--bs-warning);
+}
+
+/* Grade badges */
+.grade-A {
+    background-color: var(--bs-success);
+}
+
+.grade-B {
+    background-color: var(--bs-primary);
+}
+
+.grade-C {
+    background-color: var(--bs-warning);
+}
+
+.grade-D {
+    background-color: var(--bs-danger);
+}
+
+.grade-F {
+    background-color: var(--bs-dark);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .stats-counter {
+        font-size: 2rem;
+    }
+    
+    .chart-container {
+        height: 300px;
+    }
+    
+    .small-chart-container {
+        height: 200px;
+    }
+}
+
+/* Print styles */
+@media print {
+    .no-print {
+        display: none !important;
+    }
+    
+    .navbar,
+    .btn,
+    .alert {
+        display: none !important;
+    }
+    
+    .container {
+        max-width: 100% !important;
+    }
+}
